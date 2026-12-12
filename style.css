@@ -1,0 +1,346 @@
+/* Anek Tamil */
+@import url("https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Reddit+Mono:wght@200..900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+/* Geist Mono */
+@import url("https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Reddit+Mono:wght@200..900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+/* Instrument Sans */
+@import url("https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Reddit+Mono:wght@200..900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+/* Geist */
+
+@import url("https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist:ital,wght@0,100..900;1,100..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Reddit+Mono:wght@200..900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.fullContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #e9ecff;
+  border-bottom: 1px solid black;
+}
+.nav-logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4.91px;
+}
+.nav-logo p {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: Instrument Sans;
+  line-height: 110%;
+  letter-spacing: -5%;
+  color: black;
+}
+.nav-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 60px;
+}
+.nav-item a {
+  text-decoration: none;
+  font-size: 15px;
+  font-family: Geist Mono;
+  line-height: 110%;
+  letter-spacing: -1%;
+  color: black;
+}
+.nav-item button {
+  border: transparent;
+  padding: 17px 12px;
+  background: #808cfd;
+  border-radius: 7.25px;
+  font-size: 15px;
+  font-family: Geist Mono;
+  line-height: 110%;
+  letter-spacing: -1%;
+  color: black;
+  transition: all 0.3s ease;
+}
+.nav-item button:hover {
+  background: #2b38b0;
+}
+
+.heroHeadline p {
+  padding: 20px;
+  font-size: 116px;
+  font-weight: bolder;
+  font-family: Anek Tamil;
+  line-height: 110%;
+  letter-spacing: -5%;
+  color: black;
+}
+.heroHeadline span {
+  color: #808dfd;
+}
+.heroSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-top: 1px solid black;
+}
+.heroImage {
+  min-width: 854px;
+  height: 480px;
+}
+.heroImage img {
+  width: 100%;
+  height: 100%;
+}
+.heroContent {
+  width: 426px;
+  height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 20px 66px 20px;
+  background-color: #e9ecff;
+}
+.contentTitle h1 {
+  font-size: 45px;
+  font-weight: bold;
+  font-family: Anek Tamil;
+  line-height: 91%;
+  letter-spacing: -3%;
+  color: black;
+}
+.contentInfo p {
+  font-size: 17px;
+  font-family: Geist;
+  line-height: 131%;
+  letter-spacing: 1%;
+  color: black;
+  margin-bottom: 32px;
+}
+.contentInfo a {
+  text-decoration: none;
+  font-size: 15px;
+  font-family: Geist Mono;
+  line-height: 110%;
+  letter-spacing: -1%;
+  color: black;
+  padding: 17px 12px;
+}
+.guidedSection {
+  width: 100%;
+  height: 480px;
+  display: flex;
+  flex-direction: row;
+}
+.guidedCard {
+  flex: 2;
+  display: flex;
+  flex-direction: row;
+  border-bottom: 1px solid black;
+  background-color: #e9ecff;
+}
+.guidedContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 20px 66px 20px;
+}
+
+.guidedContent:nth-child(1) {
+  border-right: 1px solid black;
+}
+.guidedImg {
+  min-width: 426.67px;
+  min-height: 479px;
+}
+.guidedImg img {
+  width: 100%;
+  height: 100%;
+}
+
+.joinTitle h1 {
+  font-size: 116px;
+  font-family: Anek Tamil;
+  line-height: 110%;
+  letter-spacing: -5%;
+  color: black;
+  padding: 10px 20px 0 20px;
+}
+.joinTitle h1 span {
+  color: #808dfd;
+}
+.discoverSection {
+  display: flex;
+  flex-direction: row;
+}
+.discoverContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  border-bottom: 1px solid black;
+  background-color: #e9ecff;
+}
+.rowTitle {
+  padding: 55px 76px 55px 20px;
+  border-top: 1px solid black;
+}
+.rowTitle h1 {
+  font-size: 45px;
+  font-family: Anek Tamil;
+  line-height: 91%;
+  letter-spacing: -3%;
+  color: black;
+}
+.discoverRow:not(.rowTitle) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px;
+  border-top: 1px solid black;
+}
+
+.discoverRow h1 {
+  font-size: 25px;
+  font-weight: bold;
+  font-family: Anek Tamil;
+  line-height: 91%;
+  letter-spacing: -3%;
+  color: black;
+}
+.discoverRow p {
+  font-size: 17px;
+  font-family: Geist;
+  line-height: 131%;
+  letter-spacing: 1%;
+  color: black;
+}
+
+.discoverRow a {
+  text-decoration: none;
+  padding: 12px 17px;
+  font-size: 15px;
+  font-family: Geist Mono;
+  line-height: 110%;
+  letter-spacing: -1%;
+  color: black;
+}
+.joinImage {
+  width: 100%;
+  max-width: 854px;
+  height: 600px;
+}
+.joinImage img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+.actionSection {
+  padding: 102px 70px;
+  background-color: #808cfd;
+}
+.actionSection p {
+  font-size: 17px;
+  font-family: Geist;
+  line-height: 131%;
+  letter-spacing: 1%;
+  color: black;
+}
+.actionSection h1 {
+  font-size: 57px;
+  font-family: Anek Tamil;
+  line-height: 100%;
+  letter-spacing: -5%;
+  color: black;
+}
+.actionSection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.actionSection a {
+  text-decoration: none;
+  padding: 12px 17px;
+  font-size: 15px;
+  font-family: Geist Mono;
+  line-height: 110%;
+  letter-spacing: -1%;
+  background-color: #e9ecff;
+  border-radius: 7.25px;
+  color: black;
+}
+footer {
+  display: flex;
+  flex-direction: column;
+  padding: 27px 20px 50px 20px;
+  background-color: #e9ecff;
+  gap: 169px;
+}
+.footerHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.footerHeader p {
+  font-size: 52.43px;
+  font-weight: bold;
+  font-family: Instrument Sans;
+  line-height: 110%;
+  letter-spacing: -5%;
+  border-radius: 7.25px;
+  color: black;
+}
+.footerBottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.contactBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contactTitle h2,
+.openingTitle h2,
+.socialTitle h2 {
+  font-size: 22px;
+  font-weight: bold;
+  font-family: Anek Tamil;
+  line-height: 131%;
+  letter-spacing: -3%;
+  color: black;
+}
+.contact p,
+.openingItem p,
+.socialItems a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: Geist;
+  line-height: 131%;
+  letter-spacing: 1%;
+  color: black;
+}
+.openingList {
+  display: flex;
+  flex-direction: column;
+}
+.openingItem {
+  display: flex;
+  flex-direction: Row;
+  justify-content: space-between;
+  text-align: left;
+  gap: 25px;
+}
+.socialItems {
+  display: flex;
+  flex-direction: column;
+}
