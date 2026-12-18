@@ -13,11 +13,31 @@
   margin: 0;
   padding: 0;
 }
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
 .fullContainer {
   max-width: 1280px;
+  height: 100%;
   margin: 0 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+#menu-toggle {
+  display: none;
 }
 nav {
+  width: 100%;
+  position: sticky;
+  top: 0;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -53,7 +73,12 @@ nav {
   line-height: 110%;
   letter-spacing: -1%;
   color: black;
+  transition: all .3s ease;
 }
+.nav-item a:hover {
+
+  color: rgb(173, 64, 64);
+ }
 .nav-item button {
   border: transparent;
   padding: 17px 12px;
@@ -72,7 +97,7 @@ nav {
 
 .heroHeadline p {
   padding: 20px;
-  font-size: 116px;
+  font-size: clamp(20px, 7vw, 110px);
   font-weight: bolder;
   font-family: Anek Tamil;
   line-height: 110%;
@@ -83,22 +108,26 @@ nav {
   color: #808dfd;
 }
 .heroSection {
+  width: 100%;
   display: flex;
   flex-direction: row;
-  align-items: center;
   border-top: 1px solid black;
 }
 .heroImage {
-  min-width: 854px;
-  height: 480px;
+  width: 66.72%;
+  min-width: 0;
+  aspect-ratio: 854 / 480;
+  overflow: hidden;
 }
 .heroImage img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  display: block;
 }
+
 .heroContent {
-  width: 426px;
-  height: 480px;
+  width: 33.28%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -130,19 +159,21 @@ nav {
   color: black;
   padding: 17px 12px;
 }
+
 .guidedSection {
   width: 100%;
-  height: 480px;
   display: flex;
   flex-direction: row;
+  align-items: stretch;
 }
 .guidedCard {
-  flex: 2;
+  width: 66.72%;
   display: flex;
   flex-direction: row;
   border-bottom: 1px solid black;
   background-color: #e9ecff;
 }
+
 .guidedContent {
   flex: 1;
   display: flex;
@@ -150,21 +181,41 @@ nav {
   justify-content: space-between;
   padding: 20px 20px 66px 20px;
 }
+.guidedContent h2 {
+  font-size: clamp(28px, 3.5vw, 45px);
+  font-weight: bold;
+  font-family: Anek Tamil;
+  line-height: 91%;
+  letter-spacing: -3%;
+  color: black;
+}
+.guidedContent p {
+  font-size: 17px;
+  font-family: Geist;
+  line-height: 131%;
+  letter-spacing: 1%;
+  color: black;
+}
 
 .guidedContent:nth-child(1) {
   border-right: 1px solid black;
 }
+
 .guidedImg {
-  min-width: 426.67px;
-  min-height: 479px;
+  min-width: 0;
+  width: 33.28%;
+  aspect-ratio: 427 / 479;
+  overflow: hidden;
 }
 .guidedImg img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .joinTitle h1 {
-  font-size: 116px;
+  font-size: clamp(38px, 9.06vw, 116px);
   font-family: Anek Tamil;
   line-height: 110%;
   letter-spacing: -5%;
@@ -174,23 +225,28 @@ nav {
 .joinTitle h1 span {
   color: #808dfd;
 }
+
 .discoverSection {
+  width: 100%;
   display: flex;
   flex-direction: row;
+  align-items: stretch;
 }
 .discoverContent {
+  width: 33.28%;
   display: flex;
   flex: 1;
   flex-direction: column;
   border-bottom: 1px solid black;
   background-color: #e9ecff;
 }
+
 .rowTitle {
   padding: 55px 76px 55px 20px;
   border-top: 1px solid black;
 }
 .rowTitle h1 {
-  font-size: 45px;
+  font-size: clamp(28px, 3.5vw, 45px);
   font-family: Anek Tamil;
   line-height: 91%;
   letter-spacing: -3%;
@@ -231,20 +287,31 @@ nav {
   letter-spacing: -1%;
   color: black;
 }
+
 .joinImage {
-  width: 100%;
-  max-width: 854px;
-  height: 600px;
+  width: 66.72%;
+  min-width: 0;
+  aspect-ratio: 854 / 600;
+  overflow: hidden;
 }
 .joinImage img {
   width: 100%;
-  height: 600px;
+  height: 100%;
   object-fit: cover;
+  display: block;
 }
+
 .actionSection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
   padding: 102px 70px;
   background-color: #808cfd;
 }
+
 .actionSection p {
   font-size: 17px;
   font-family: Geist;
@@ -259,13 +326,7 @@ nav {
   letter-spacing: -5%;
   color: black;
 }
-.actionSection {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
-}
+
 .actionSection a {
   text-decoration: none;
   padding: 12px 17px;
@@ -276,8 +337,15 @@ nav {
   background-color: #e9ecff;
   border-radius: 7.25px;
   color: black;
+  transition: all .3s ease;
 }
+.actionSection a:hover {
+     background-color: #000000;
+   color: rgb(255, 255, 255);
+}
+
 footer {
+  width: 100%;
   display: flex;
   flex-direction: column;
   padding: 27px 20px 50px 20px;
@@ -285,10 +353,24 @@ footer {
   gap: 169px;
 }
 .footerHeader {
+  width: 100%;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
 }
+.footerIcon {
+  width: 23%;
+  min-width: 0;
+  aspect-ratio: 229 / 136;
+  overflow: hidden;
+}
+.footerIcon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .footerHeader p {
   font-size: 52.43px;
   font-weight: bold;
@@ -343,4 +425,136 @@ footer {
 .socialItems {
   display: flex;
   flex-direction: column;
+}
+
+@media screen and (max-width: 799px) {
+  .humbugerIcon {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    position: relative;
+    cursor: pointer;
+  }
+  .humbugerIcon span {
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background-color: black;
+  }
+  .humbugerIcon span:nth-child(1) {
+    transform: rotate(90deg);
+  }
+  #menu-toggle:checked ~ .humbugerIcon span:nth-child(2) {
+    display: none;
+  }
+  #menu-toggle:checked ~ .nav-item {
+    opacity: 1;
+  }
+  .nav-item {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+  }
+  .nav-item a {
+    padding: 20px;
+    width: 100%;
+    font-size: 38px;
+    font-weight: 600;
+    font-family: Anek Tamil;
+    color: black;
+    text-transform: uppercase;
+    border-bottom: 1px solid black;
+    background-color: #ffffff;
+    line-height: 100%;
+  }
+
+  .heroSection {
+    flex-direction: column;
+  }
+  .heroImage {
+    width: 100%;
+    aspect-ratio: 375 / 225;
+    overflow: hidden;
+  }
+  .heroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .heroContent {
+    width: 100%;
+    padding-right: 20px;
+    padding-bottom: 30px;
+  }
+  .contentInfo p {
+    font-size: 15px;
+  }
+  .guidedSection {
+    flex-direction: column-reverse;
+  }
+  .guidedCard {
+    width: 100%;
+    flex-direction: column;
+  }
+  .guidedContent {
+    padding: 20px;
+  }
+  .guidedImg {
+    width: 100%;
+  }
+  .guidedContent:nth-child(1) {
+    border-right: none;
+    border-bottom: 1px solid black;
+  }
+  .discoverSection {
+    flex-direction: column-reverse;
+  }
+  .discoverContent {
+    width: 100%;
+  }
+  .joinImage {
+    width: 100%;
+  }
+  .rowTitle {
+    padding: 20px;
+    border-top: none;
+  }
+  .discoverRow p {
+    font-size: 15px;
+  }
+  .discoverRow a {
+    text-decoration: none;
+    padding: 22px 27px;
+    text-align: center;
+  }
+  .actionSection {
+    padding: 120px 20px;
+  }
+  .footerHeader {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .footerIcon {
+    width: 150px;
+  }
+  .footerBottom {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .openingItem {
+    gap: 0;
+  }
 }
